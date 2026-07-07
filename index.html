@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitLife — Твоё тело. Твои правила.</title>
+<meta name="description" content="Простые тренировки, реальные результаты и поддержка сообщества — без сложных схем и разочарований.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">Fit<span>Life</span></a>
+    <nav class="nav" id="nav">
+      <a href="#programs">Тренировки</a>
+      <a href="#blog">Питание и ЗОЖ</a>
+      <a href="#stories">Сообщество</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="cta-small desktop-only" data-cta>Начать</button>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#programs">Тренировки</a>
+    <a href="#blog">Питание и ЗОЖ</a>
+    <a href="#stories">Сообщество</a>
+    <a href="#faq">FAQ</a>
+    <button class="btn btn--primary" data-cta>Начать тренировку</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- Экран 1: Hero -->
+  <section class="hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <p class="eyebrow">10 000+ уже начали свой путь</p>
+      <h1>Твоё тело. Твои правила.<br>Начни сегодня.</h1>
+      <p class="hero__subtitle">Простые тренировки, реальные результаты и поддержка сообщества — без сложных схем и разочарований.</p>
+      <div class="hero__actions">
+        <button class="btn btn--primary btn--lg" data-cta>Получить план бесплатно</button>
+        <a href="#how" class="btn btn--ghost">Смотреть, как это работает</a>
+      </div>
+    </div>
+    <a href="#stats" class="scroll-indicator" aria-label="Прокрутить вниз">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- Экран 2: Цифры доверия -->
+  <section class="stats" id="stats">
+    <div class="container stats__grid">
+      <div class="stat">
+        <span class="stat__num" data-count="10000">0</span><span class="stat__suffix">+</span>
+        <p>участников</p>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="500">0</span><span class="stat__suffix">+</span>
+        <p>тренировок</p>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="49" data-decimal="10">0</span>
+        <p>рейтинг</p>
+      </div>
+      <div class="stat">
+        <span class="stat__num" data-count="30">0</span>
+        <p>дней до результата</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Экран 3: Как это работает -->
+  <section class="how" id="how">
+    <div class="container">
+      <h2>Как это работает</h2>
+      <div class="how__grid">
+        <div class="how__step">
+          <div class="how__icon">🎯</div>
+          <h3>1. Выбери цель</h3>
+          <p>Похудение, сила, гибкость или просто больше энергии — начни с того, что важно тебе.</p>
+        </div>
+        <div class="how__step">
+          <div class="how__icon">📋</div>
+          <h3>2. Получи программу</h3>
+          <p>Персональный план тренировок, который подстраивается под твой уровень и график.</p>
+        </div>
+        <div class="how__step">
+          <div class="how__icon">📈</div>
+          <h3>3. Тренируйся и отслеживай прогресс</h3>
+          <p>Видимые результаты и поддержка сообщества на каждом шаге.</p>
+        </div>
+      </div>
+      <div class="center-cta">
+        <button class="btn btn--primary" data-cta>Выбрать свою цель</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Экран 4: Программы -->
+  <section class="programs" id="programs">
+    <div class="container">
+      <h2>Популярные программы тренировок</h2>
+      <div class="programs__track">
+        <article class="card">
+          <div class="card__img card__img--1"></div>
+          <div class="card__body">
+            <span class="badge">Новичок</span>
+            <h3>Старт с нуля</h3>
+            <p>4 недели · 20 мин/день</p>
+            <button class="btn btn--outline" data-cta>Попробовать бесплатно</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__img card__img--2"></div>
+          <div class="card__body">
+            <span class="badge">Средний</span>
+            <h3>Сила и выносливость</h3>
+            <p>8 недель · 35 мин/день</p>
+            <button class="btn btn--outline" data-cta>Попробовать бесплатно</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__img card__img--3"></div>
+          <div class="card__body">
+            <span class="badge">Продвинутый</span>
+            <h3>Полный контроль тела</h3>
+            <p>12 недель · 45 мин/день</p>
+            <button class="btn btn--outline" data-cta>Попробовать бесплатно</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__img card__img--4"></div>
+          <div class="card__body">
+            <span class="badge">Все уровни</span>
+            <h3>Растяжка и восстановление</h3>
+            <p>2 недели · 15 мин/день</p>
+            <button class="btn btn--outline" data-cta>Попробовать бесплатно</button>
+          </div>
+        </article>
+      </div>
+      <div class="center-cta">
+        <button class="btn btn--secondary">Смотреть все программы</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Экран 5: Истории успеха -->
+  <section class="stories" id="stories">
+    <div class="container">
+      <h2>Истории успеха</h2>
+      <div class="stories__track">
+        <blockquote class="story">
+          <p>"За 2 месяца я не узнала себя — не только тело, но и уверенность в себе."</p>
+          <cite>— Алина, 29 лет</cite>
+        </blockquote>
+        <blockquote class="story">
+          <p>"Наконец нашёл программу, которую реально хочется продолжать каждый день."</p>
+          <cite>— Дмитрий, 34 года</cite>
+        </blockquote>
+        <blockquote class="story">
+          <p>"Сообщество поддерживает даже в те дни, когда лень побеждает. Это бесценно."</p>
+          <cite>— Марина, 41 год</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Экран 6: Блог -->
+  <section class="blog" id="blog">
+    <div class="container">
+      <h2>Питание и ЗОЖ</h2>
+      <div class="blog__grid">
+        <article class="blog-card">
+          <div class="blog-card__img blog-card__img--1"></div>
+          <h3>5 привычек для энергии по утрам</h3>
+          <p>Простые шаги, которые реально работают.</p>
+        </article>
+        <article class="blog-card">
+          <div class="blog-card__img blog-card__img--2"></div>
+          <h3>Что есть до и после тренировки</h3>
+          <p>Без сложных диет и подсчёта каждого грамма.</p>
+        </article>
+        <article class="blog-card">
+          <div class="blog-card__img blog-card__img--3"></div>
+          <h3>Как наладить сон за 7 дней</h3>
+          <p>Маленькие изменения — большой эффект.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Экран 7: Финальный CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <h2>Готов изменить свою жизнь?</h2>
+      <p>Начни прямо сейчас — это бесплатно.</p>
+      <button class="btn btn--primary btn--lg" data-cta>Присоединиться сейчас</button>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <h2>Частые вопросы</h2>
+      <div class="faq__list">
+        <details>
+          <summary>Нужен ли опыт тренировок?</summary>
+          <p>Нет, у нас есть программы для полных новичков — начинай с любого уровня.</p>
+        </details>
+        <details>
+          <summary>Сколько это стоит?</summary>
+          <p>Базовый план бесплатный. Расширенные программы доступны по подписке.</p>
+        </details>
+        <details>
+          <summary>Нужен ли спортзал?</summary>
+          <p>Нет, большинство программ рассчитаны на тренировки дома без оборудования.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__col">
+      <a href="#" class="logo">Fit<span>Life</span></a>
+      <p>Твоё тело. Твои правила.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Навигация</h4>
+      <a href="#programs">Тренировки</a>
+      <a href="#blog">Питание и ЗОЖ</a>
+      <a href="#stories">Сообщество</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="footer__col">
+      <h4>Соцсети</h4>
+      <a href="#">Instagram</a>
+      <a href="#">Telegram</a>
+      <a href="#">YouTube</a>
+    </div>
+    <div class="footer__col">
+      <h4>Рассылка</h4>
+      <form class="subscribe" id="subscribeForm">
+        <input type="email" placeholder="Твой email" required aria-label="Email для рассылки">
+        <button type="submit" class="btn btn--primary">OK</button>
+      </form>
+      <p class="subscribe__msg" id="subscribeMsg"></p>
+    </div>
+  </div>
+  <p class="footer__legal">© 2026 FitLife. Все права защищены.</p>
+</footer>
+
+<!-- Sticky mobile CTA -->
+<button class="sticky-cta" id="stickyCta" data-cta>Начать</button>
+
+<script src="script.js"></script>
+</body>
+</html>
